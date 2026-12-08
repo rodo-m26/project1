@@ -1,18 +1,34 @@
 #include <Arduino.h>
 
-// put function declarations here:
-int myFunction(int, int);
 
-void setup() {
+// Mapeo de pines
+
+
+// FSM definiciones
+
+// ISR
+
+
+// motor
+
+// config PWM
+
+// init motor
+
+// parada emergencia
+
+
+// FSM
+
+// fsm start
+// fsm fallos
+// fsm reset
+// matriz de transiciones
+
+void setup () {
   // put your setup code here, to run once:
-  int result = myFunction(2, 3);
 }
 
-void loop() {
+void loop () {
   // put your main code here, to run repeatedly:
-}
-
-// put function definitions here:
-int myFunction(int x, int y) {
-  return x + y;
 }
